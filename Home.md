@@ -8,22 +8,16 @@ ABOUT WEB AND WML
 WEB
 ---
 
-WEB   is   the  Most  Standard  Technology for  WEB  invented  by  wilmix  jemin  j  in  JDollar at 
+WEB   is   the  Most  Standard  Technology for  WEB  invented  by  wilmix  jemin  j  in  JAS at 
 
   OCT  2015 to   develop  a    webpage.
 
-Today   by  using   html  standards results   in   hackers  access.
-
-And  virus  penetrate   through  html.  and  due  to  this  results  
-
-in  loss  of  business.
-
-So  Web  is  used  instead  of  html.
-
-Web  is  used   instead  of  internet.
-
+Web  is  used   instead  of  today   internet   tools   which    is  not    fast.
 
 Expansion  of  WEB  is  "Wilmix   Encryption  for  Business".
+
+W  stands  for  wilmix  hence  it is  invented  by  wilmix.
+
 
 
 
@@ -62,7 +56,7 @@ d)  WEB  contains  beautiful  designs  and Themes  .
 
 e)  WEB  also  act  as  DYNAMIC  HTML  and  it   can
 
-interact  with  security   DATABASE  WDBAJ$.
+interact  with  security   DATABASE  WDBAJAS.
 
 f) WEB  also  has  OOPS  concepts.
 
@@ -87,7 +81,7 @@ k) So  a  Client  can  kept  any   secret  data  in  (WEB)  namespace  url  and
 so  it  can  be  reused  for  futhure  use.
 
 
-l) It  is  used   to  convert   a   style  sheet  or  any  html  form   to  a 
+l) It  is  used   to  convert   a   style  sheet  or  any   WML form   to  a 
 
 encrypted  format.
 
@@ -97,7 +91,7 @@ n) Encrypted   data   from   WEB  is    used   for   constructing
 
 GRAPHS   ,  Report,  charts, etc.
 
-0) IT  directly  interact   with  JDollar  ,WDBAJ$ , JAVA ,  .Net  ,and  all  Latest  Technologies  of  JDollar.
+0) IT  directly  interact   with  JAS  ,WDBAJAS , JAVA ,  .Net  ,and  all  Latest  Technologies  of  JAS.
 
 p) IT  is  used  to  display  contents  of  Youtube  and  games....
 
@@ -107,7 +101,7 @@ important  tools  for  Security.
 
 s)  Includes  all  CDollar  Advantages.
 
-t)  It  uses   multiprotocols  than  Internet.
+t)  It  uses   multiprotocols  like  Internet..
 
 u)   It  is   Protocol  specific   for  encryption.
 
@@ -123,7 +117,9 @@ WML  is  "Wilmix Manipulation Language"  used  with  WEB  technology  as
 
 a   framework  and  very  fast  user  interface  design and  it  will  act  like  a   userfriendly  framework.
 
-WML  is  invented  by   wilmix  jemin  j  at  JDollar(J$)  Technology   at  october  2015.
+WML  is  invented  by   wilmix  jemin  j  at  JAS(JAS)  Technology   at  october  2015.
+
+WML   is   a    Jesus  christ  wisdom.
 
 It  saves   time   and  cost.
 
@@ -152,7 +148,7 @@ ADVANTAGES
 
 -->  it  requires  no knowledge  of   studying  CDollar,etc.
 
--->   It's   url  can  be  called like  a   webservice  in any  Program  say  JAVA,Dotnet,PHP,etc.
+-->   It's   url  can  be  called like  a   webservice  in any  Program  say  JAVA,Dotnet,PHP  or  any  program,etc.
 
 --->  It  is    one  of  the  Most  Advanced  Interface  Design  Langauage.
 
@@ -164,6 +160,14 @@ ADVANTAGES
 
 so  WEB Technology  is   a  NO:1  for  User Friendly Interface  design.
 
+-->  IT  also   accept   any  JSON  values   and  allow  angular js  to  evaluate  it.
+
+so  WEB  is   also used   with   Angularjs.
+
+->  IT  also   has   all  the  property  which  java  had   and   most  advanced  than  java/j2ee.
+
+
+
 References:
 -----------
 
@@ -171,9 +175,9 @@ References:
 
 ->User   Must   Learn  WML  language 
 
+Note:   WML   syntax   and  outputs  will  not  be   shown.
+Since   WML  is  not   opensource  due   to   userfriendly  design.
 
+AND  Web  is   the  Last   Technology   of  JAS.
 
-
-
-
-
+====================END   OF   JAS   TECHNOLOGIES========================
