@@ -259,6 +259,12 @@ Note:   WML   syntax   and  outputs  will   be   shown  but  for  more  detail a
   can  be  seen  at  Enterprise Edition not  at WEB1.0 and  WML professional  edition.  
 Since WEB1.0  and  WML for  Enterprise Edition is  not   opensource  due   to   userfriendly  design.
 
+Note:
+=====
+
+Web1.0 and WML Webservice Tutorial main url:
+
+https://sites.google.com/site/web10programminglanguage/home
 
 
 
