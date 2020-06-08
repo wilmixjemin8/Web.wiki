@@ -186,8 +186,6 @@ https://sites.google.com/site/web10programminglanguage/home
 
 Note: Web  and  WXML  is   also  called  as  WEB1.0 and   it  is  part  of  CWEB technologies.
 
-====================BEGINING  OF   CWEB   TECHNOLOGIES========================
-
 
 
 
